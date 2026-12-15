@@ -76,6 +76,12 @@
   </div>
 
   <!-- Scripts loaded in strict dependency order -->
+  <script>
+  window.onerror = function(msg, url, line) {
+    document.getElementById('app-root').innerHTML =
+      '<div class="card" style="padding:20px;color:#ff6b6b;"><b>出錯檔案：</b>' + url + '<br><b>第幾行：</b>' + line + '<br><b>錯誤原因：</b>' + msg + '</div>';
+  };
+</script>
   <script src="data.js"></script>
   <script src="minigames.js"></script>
   <script src="engine.js"></script>
